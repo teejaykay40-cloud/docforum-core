@@ -3,8 +3,6 @@ dist/
 build/
 backend/dist/
 backend/node_modules/
-.env
-.env.local
 *.log
 .DS_Store
 # Local Postgres data dirs (embedded-postgres, used for dev/test — see
@@ -16,3 +14,4 @@ backend/coverage/
 
 # Load-test seed output (holds short-lived access tokens), issue #349
 backend/tests/load/seed-*.json
+config.bat
